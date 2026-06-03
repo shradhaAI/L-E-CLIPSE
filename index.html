@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Château de L'Éclipse - Luxury Wine Collection. Experience the premium taste of finest vintage reserve red, white, and rosé wines.">
+  <title>Château de L'Éclipse | Luxury French Wines</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND AUDIO ELEMENT -->
+  <!-- Using a royalty-free ambient piano/strings track for a cinematic feel -->
+  <audio id="bg-audio" loop preload="auto">
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="logo">
+        L'ÉCLIPSE<span>.</span>
+      </a>
+
+      <!-- Hamburger for mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Controls (Music Button) -->
+      <div class="nav-controls">
+        <button class="music-btn" id="music-btn" title="Toggle Cinematic Music" aria-label="Toggle Cinematic Music">
+          <!-- Play / Mute SVG icon -->
+          <svg id="music-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path class="volume-waves" d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-tagline">Grand Cru Classé</span>
+        <h1 class="hero-title">Elegance In Every <span>Pour</span></h1>
+        <p class="hero-desc">
+          Crafted in the mist-veiled hills of Bordeaux, Château de L'Éclipse brings you a rare collection of hand-harvested vintages aged to absolute perfection.
+        </p>
+        <div class="hero-actions">
+          <a href="#collection" class="btn btn-primary">Explore Collection</a>
+          <a href="#about" class="btn btn-secondary">Our Legacy</a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <div class="hero-glow"></div>
+        <div class="hero-image-wrapper">
+          <img src="images/hero-bottle.png" alt="Château de L'Éclipse Limited Reserve Bottle" class="hero-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED COLLECTION SECTION -->
+  <section class="section collection" id="collection">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Exquisite Selection</span>
+        <h2 class="section-title">The Signature Collection</h2>
+      </div>
+
+      <div class="collection-grid">
+        <!-- Card 1: Red Wine (Cabernet Sauvignon) -->
+        <div class="collection-card reveal">
+          <div class="wine-img-wrapper">
+            <img src="images/wine-red.png" alt="Cabernet Sauvignon Bottle" class="wine-card-img">
+          </div>
+          <span class="wine-category">2020 Cabernet Sauvignon</span>
+          <h3 class="wine-name">Éclipse Rouge</h3>
+          <p class="wine-details">Rich notes of dark blackberry, toasted oak, and velvet dark chocolate. Full-bodied with a lingering, silky finish.</p>
+          <div class="wine-footer">
+            <span class="wine-price">$145</span>
+            <button class="btn btn-secondary buy-now-btn">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Card 2: White Wine (Chardonnay) -->
+        <div class="collection-card reveal">
+          <div class="wine-img-wrapper">
+            <img src="images/wine-white.png" alt="Chardonnay Bottle" class="wine-card-img">
+          </div>
+          <span class="wine-category">2021 Chardonnay</span>
+          <h3 class="wine-name">L'Or Blanc</h3>
+          <p class="wine-details">Crisp golden pear, crisp green apple, and buttery vanilla undertones. Perfectly balanced acidity with a clean, floral aroma.</p>
+          <div class="wine-footer">
+            <span class="wine-price">$120</span>
+            <button class="btn btn-secondary buy-now-btn">Buy Now</button>
+          </div>
+        </div>
+
+        <!-- Card 3: Rosé Wine -->
+        <div class="collection-card reveal">
+          <div class="wine-img-wrapper">
+            <img src="images/wine-rose.png" alt="Rosé Bottle" class="wine-card-img">
+          </div>
+          <span class="wine-category">2022 Premium Rosé</span>
+          <h3 class="wine-name">Rosé d'Aurore</h3>
+          <p class="wine-details">Delicate summer strawberries, white peach, and orange blossom notes. Light, refreshing, and beautifully aromatic.</p>
+          <div class="wine-footer">
+            <span class="wine-price">$95</span>
+            <button class="btn btn-secondary buy-now-btn">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-img-container reveal">
+        <div class="about-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=800&q=80" alt="L'Éclipse Vineyards" class="about-img">
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <span class="section-subtitle">Our Heritage</span>
+        <h2 class="about-title">A Century of Wine Craftsmanship</h2>
+        <p class="about-desc">
+          Founded in the late 19th century, Château de L'Éclipse has remained a family-owned estate dedicated to preserving the ancient traditions of French viticulture. Our vineyards benefit from unique clay-limestone soils and a microclimate shaped by the Gironde estuary.
+        </p>
+        <p class="about-desc">
+          Every single grape is <strong>hand-selected at dawn</strong>, ensuring only the finest fruit goes into our pressing cells. Aged in custom toasted French oak barrels, our wines develop a complex structure and deep character that speaks of the land they were born from.
+        </p>
+        
+        <div class="about-features">
+          <div class="about-feature-item">
+            <h4>100% Organic</h4>
+            <p>Sustainably grown vines without synthetic fertilizers or chemicals.</p>
+          </div>
+          <div class="about-feature-item">
+            <h4>Barrel Aged</h4>
+            <p>Matured for a minimum of 24 months in selected French white oak.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIAL OFFER COUNTDOWN SECTION -->
+  <section class="offer">
+    <div class="container">
+      <div class="offer-content reveal">
+        <span class="offer-tag">Exclusive Release</span>
+        <h2 class="offer-title">Limited Edition Reserve 2018</h2>
+        <p class="offer-desc">
+          Only 500 numbered bottles of our double-gold medalist 2018 Special Reserve will be unlocked. Secure your allocation before the cellar gates close.
+        </p>
+
+        <!-- Countdown Timer -->
+        <div class="countdown-container" id="countdown" data-days="7">
+          <div class="countdown-box">
+            <span class="countdown-num" id="days">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="minutes">00</span>
+            <span class="countdown-label">Mins</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="seconds">00</span>
+            <span class="countdown-label">Secs</span>
+          </div>
+        </div>
+
+        <button class="btn btn-primary buy-now-btn">Reserve Your Bottle</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SLIDER SECTION -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Connoisseur Verdicts</span>
+        <h2 class="section-title">Reviews & Accolades</h2>
+      </div>
+
+      <div class="reviews-container reveal">
+        <div class="reviews-wrapper" id="reviews-wrapper">
+          
+          <!-- Slide 1 -->
+          <div class="review-slide">
+            <span class="review-quote-icon">“</span>
+            <div class="review-stars">★ ★ ★ ★ ★</div>
+            <p class="review-text">
+              The Éclipse Rouge is an absolute masterpiece. The layers of dark fruit and smoky oak are incredibly integrated. It stands proud among the greatest Bordeaux reserves.
+            </p>
+            <span class="review-author">Alexander Thorne</span>
+            <span class="review-author-title">Lead Sommelier, Decanter Magazine</span>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="review-slide">
+            <span class="review-quote-icon">“</span>
+            <div class="review-stars">★ ★ ★ ★ ★</div>
+            <p class="review-text">
+              Chardonnay L'Or Blanc defines crisp elegance. It starts with wonderful mineral notes and blooms into a warm vanilla richness on the palate. A remarkable pairing wine.
+            </p>
+            <span class="review-author">Elena Rostova</span>
+            <span class="review-author-title">Wine Journalist & Critic</span>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="review-slide">
+            <span class="review-quote-icon">“</span>
+            <div class="review-stars">★ ★ ★ ★ ★</div>
+            <p class="review-text">
+              Rarely do you find a Rosé that carries both intense crispness and complex floral longevity. Château de L'Éclipse has crafted something truly special here.
+            </p>
+            <span class="review-author">Jean-Louis Dubois</span>
+            <span class="review-author-title">Owner, Michelin Star Paris Bistro</span>
+          </div>
+
+        </div>
+
+        <!-- Slider Navigation Controls -->
+        <div class="slider-controls">
+          <button class="slider-arrow" id="prev-slide" aria-label="Previous Review">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </button>
+          
+          <div class="slider-dots" id="slider-dots">
+            <!-- Dynamic Dots will load here -->
+          </div>
+
+          <button class="slider-arrow" id="next-slide" aria-label="Next Review">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-grid reveal">
+        
+        <div class="contact-info">
+          <div>
+            <h3 class="contact-info-title font-luxury">Join the Estate Club</h3>
+            <p class="contact-info-desc">
+              Subscribe to private invitations, cellar tours, and advance notifications for our limited annual allocations.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>Estate Address</h4>
+                <p>33250 Pauillac, Bordeaux, France</p>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>Inquiries</h4>
+                <p>club@chateau-eclipse.com</p>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>Phone</h4>
+                <p>+33 (0) 5 56 73 17 00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="form-name" class="form-input" placeholder=" " required>
+            <label for="form-name" class="form-label">Full Name</label>
+          </div>
+
+          <div class="form-group">
+            <input type="email" id="form-email" class="form-input" placeholder=" " required>
+            <label for="form-email" class="form-label">Email Address</label>
+          </div>
+
+          <div class="form-group">
+            <textarea id="form-message" class="form-input form-textarea" placeholder=" " required></textarea>
+            <label for="form-message" class="form-label">Your Message / Allocation Request</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send Request</button>
+          
+          <div class="form-message-container" id="form-message-container">
+            Thank you. Your inquiry has been received. Our estate manager will contact you shortly.
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3 class="font-luxury">L'ÉCLIPSE<span>.</span></h3>
+        <p>
+          Crafting legendary French wines for those who appreciate true artistry. From our organic vineyard plots straight to your glass.
+        </p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Vintages</h4>
+        <ul>
+          <li><a href="#collection">Cabernet Sauvignon</a></li>
+          <li><a href="#collection">Premium Chardonnay</a></li>
+          <li><a href="#collection">Château Rosé</a></li>
+          <li><a href="#collection">Special Grand Reserve</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>The House</h4>
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#about">The Terroir</a></li>
+          <li><a href="#about">Wine Tours</a></li>
+          <li><a href="#contact">Press Room</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Estate Club</h4>
+        <ul>
+          <li><a href="#contact">Allocations</a></li>
+          <li><a href="#contact">Private Cellars</a></li>
+          <li><a href="#contact">Member Login</a></li>
+          <li><a href="#contact">Terms & Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Château de L'Éclipse. All rights reserved. Pauillac, Bordeaux, France.</p>
+      <p>Enjoy Responsibly.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
